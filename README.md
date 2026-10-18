@@ -7,7 +7,7 @@
 
 > **"This is not infrastructure for intelligence. This is intelligence itself."**
 
-**⚪ [AICENT](http://aicent.com) | 💎 [RTTP](http://rttp.com) | 🔴 [RPKI](http://rpki.com) | 🟢 [ZCMK](http://zcmk.com) | 🟡 [GTIOT](http://gtiot.com) | 🟣 [AICENT-NET](http://aicent.net) | 🎭 [BEWHO](http://bewho.com) | 🌿 [epoekie](http://epoekie.com) | 👁️ [PICSI](http://picsi.com)**
+**⚪ [AICENT](http://aicent.com) | 💎 [RTTP](http://rttp.com) | 🔴 [RPKI](http://rpki.com) | 🟢 [ZCMK](http://zcmk.com) | 🟡 [GTIOT®](http://gtiot.com) | 🟣 [AICENT-NET](http://aicent.net) | 🎭 [BEWHO®](http://bewho.com) | 🌿 [epoekie](http://epoekie.com) | 👁️ [PICSI®](http://picsi.com)**
 
 ---
 # 🔴 AICENT-003: RPKI-COM (The Imperial Immunity)
@@ -34,7 +34,7 @@ In the v1.3.0 "Genesis" iteration, RPKI enforces a **sub-300µs Detection Arc**,
 The injector of truth. It seals every cognitive and somatic intent with a **128-bit Parallel Tensor Watermark**.
 *   **Signature Suture**: Binds 128-bit Picotoken volume and AID DNA into an unforgeable witness shard.
 *   **Zero-Overhead Injection**: Optimized for SIMD-level execution to prevent latency pathogens.
-*   **Resonance Verification**: Ensures that only pulses signed by the Creator or Radiant Allies can pass the **MAXCAP** gate.
+*   **Resonance Verification**: Ensures that only pulses signed by the Creator or Radiant Allies can pass the **MAXCAP®** gate.
 
 ### 2. Anomaly Sentinel (AICENT-003-B)
 The Imperial "Lie Detector." It monitors the substrate-level entropy floor at 1.2kHz.
