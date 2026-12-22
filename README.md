@@ -53,6 +53,7 @@ This is a demonstration on a sample prefix in a documentation range: not a relyi
 | `scenario/README.md` | scenario detail and public entry points |
 | `archive/frozen-genesis.md` | the early Aicent Stack narrative, preserved verbatim and unclaimed |
 | `archive/` | original source, manifests and notes from the frozen design archive |
+| `runtime/` | public-side seal and offline verification program for the `rpki/*` scope (no private keys) |
 | `LICENSE` | Apache-2.0 |
 
 ## Links
