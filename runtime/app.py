@@ -93,7 +93,7 @@ class H(BaseHTTPRequestHandler):
             ok, why = verify_offline(receipt)
             return self._send(200, {'ok': ok, 'why': why, 'organ_stamp': 'IQA Organ Stamp (delegated)', 'seal_seq': receipt.get('seal_seq'), 'seq_alloc': CRED.get('seq_alloc'),
                                     'scope': CRED.get('scope'), 'serial': CRED.get('serial'),
-                                    'prefix': receipt.get('prefix')})
+                                    'prefix': receipt.get('prefix'), 'asn': receipt.get('asn')})
         self._send(404, {'error': 'not found'})
 
 if __name__ == '__main__':
