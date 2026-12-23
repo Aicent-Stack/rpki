@@ -25,10 +25,11 @@ The Organ Authorization credential for this scenario is public material under th
 | scoped public key | `d52806b11e3676efd638944b1ef038a0302be9de0cccafaf7931430734c64bc5` |
 | scoped fingerprint | `d0c27d59ec7afe1d` |
 | validity | 2026-12-22T00:00:00Z to 2027-06-22T00:00:00Z |
+| seq_alloc (root-signed) | `[1, 10000]` |
 | credential JSON | [azuli.com/materials/rpki-2026-12-22-01.json](https://azuli.com/materials/rpki-2026-12-22-01.json) |
 | public directory | [azuli.com/materials/index.json](https://azuli.com/materials/index.json) |
 
-The private half of the scoped key stays on the signing host; this repository, the material directory and the verifier hold public bytes only. A credential authorizes a scope, never a product or a company.
+Each sealed record carries a monotonically increasing `seal_seq` inside the canonical signed bytes; any record outside the root-signed `seq_alloc` is refused offline, and the verifier result carries `IQA Organ Stamp (delegated)`. The private half of the scoped key stays on the signing host; this repository, the material directory and the verifier hold public bytes only. A credential authorizes a scope, never a product or a company.
 
 ## Declaration and offline verification
 
